@@ -42,8 +42,7 @@ sit-ise-syllabus-chatbot/
 ├── README.md                  # Project overview & setup guide
 ├── DEMO.md                    # Live walkthrough & sample Q&A showcase
 ├── .gitignore                 # Excludes local secrets and cache files
-├── assets/
-│   └── demo_screenshot.jpg    # Application screenshot
+├── demo_screenshot.jpg    # Application screenshot
 ├── syllabi/                   # Official SIT ISE syllabus PDFs (Year 1 to Year 4)
 │   ├── year1.pdf
 │   ├── year2.pdf
